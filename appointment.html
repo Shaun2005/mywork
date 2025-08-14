@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HealthLink • Appointment</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">HealthLink</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="chat.html">Consult</a>
+      <a href="diagnosis.html">Diagnosis</a>
+      <a href="appointment.html">Appointment</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h1>Book an appointment</h1>
+      <form id="apptForm">
+        <label>Your name<input id="apptName" required></label>
+        <label>Reason<input id="apptReason" required></label>
+        <label>Date<input id="apptDate" type="date" required></label>
+        <label>Time<input id="apptTime" type="time" required></label>
+        <label>Hospital
+          <select id="hospital">
+            <option value="">Choose hospital</option>
+            <option>Korle-Bu Teaching Hospital</option>
+            <option>37 Military Hospital</option>
+            <option>Komfo Anokye Teaching Hospital</option>
+          </select>
+        </label>
+        <p><button class="btn" type="submit">Book now</button></p>
+      </form>
+      <div id="apptResult"></div>
+    </div>
+  </main>
+
+  <footer>© <span id="year5"></span> HealthLink</footer>
+</body>
+</html>

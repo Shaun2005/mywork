@@ -1,0 +1,12 @@
+:root{--bg:#7fffd4;--ink:#08343a;--accent:#0aa2a2}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--ink)}
+header{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;background:linear-gradient(0deg,rgba(0,0,0,.03),rgba(0,0,0,.03)),var(--bg)}
+.brand{font-weight:800;font-size:18px}
+nav a{text-decoration:none;color:var(--ink);margin-left:12px;font-weight:600}
+.container{max-width:980px;margin:20px auto;padding:0 18px}
+.card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.grid{display:grid;gap:16px}.cols-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.btn{background:var(--accent);color:#fff;padding:10px 14px;border:none;border-radius:8px;cursor:pointer}.btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}.small{font-size:13px}
+.chat{height:300px;overflow:auto;border:1px solid rgba(0,0,0,.08);padding:10px;background:#f7fffd;border-radius:8px}
+.msg{margin:8px 0;padding:8px 12px;border-radius:10px;max-width:80%}.msg.you{background:#fff;margin-left:auto}.msg.doc{background:#e9fbff}
+label{display:block;margin:8px 0}input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(0,0,0,.12)}footer{text-align:center;padding:18px;margin-top:22px}

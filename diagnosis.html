@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HealthLink • Diagnosis</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">HealthLink</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="chat.html">Consult</a>
+      <a href="diagnosis.html">Diagnosis</a>
+      <a href="appointment.html">Appointment</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h1>Quick symptom checker</h1>
+      <form id="dxForm">
+        <div class="row">
+          <label><input type="checkbox" value="Cold"> Cold</label>
+          <label><input type="checkbox" value="Cough"> Cough</label>
+          <label><input type="checkbox" value="Fever"> Fever</label>
+          <label><input type="checkbox" value="Fatigue"> Fatigue</label>
+          <label><input type="checkbox" value="Headache"> Headache</label>
+        </div>
+        <label>Anything else<textarea id="freeText" rows="3" placeholder="Notes"></textarea></label>
+        <p><button class="btn" type="submit">Get guidance</button></p>
+      </form>
+      <div id="dxResult"></div>
+    </div>
+  </main>
+
+  <footer>© <span id="year4"></span> HealthLink</footer>
+</body>
+</html>

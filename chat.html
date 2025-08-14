@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HealthLink • Consult</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">HealthLink</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="chat.html">Consult</a>
+      <a href="diagnosis.html">Diagnosis</a>
+      <a href="appointment.html">Appointment</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main class="container grid cols-2">
+    <section class="card">
+      <h1>Chat with a doctor</h1>
+      <div id="chatBox" class="chat" aria-live="polite"></div>
+      <form id="chatForm">
+        <label>Message<input id="message" name="message" placeholder="Describe your concern..." required></label>
+        <p><button class="btn" type="submit">Send</button></p>
+      </form>
+      <p class="help">This demo auto-replies for presentation purposes.</p>
+    </section>
+
+    <section class="card">
+      <h2>Call a doctor</h2>
+      <p>Use your phone app to call: <a href="tel:+233201234567">+233 20 123 4567</a></p>
+    </section>
+  </main>
+
+  <footer>© <span id="year3"></span> HealthLink</footer>
+</body>
+</html>
